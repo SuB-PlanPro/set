@@ -201,12 +201,6 @@
       <dependencies>
         <dependency>
           <groupId>org.eclipse.set</groupId>
-          <artifactId>org.eclipse.set.browser.cef.win32</artifactId>
-          <version>60.31.0</version>
-          <type>jar</type>
-        </dependency>
-        <dependency>
-          <groupId>org.eclipse.set</groupId>
           <artifactId>org.eclipse.set.browser.lib</artifactId>
           <version>60.31.0</version>
           <type>jar</type>
